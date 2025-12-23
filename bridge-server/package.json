@@ -1,14 +1,34 @@
 {
   "name": "@intelligentinternet/gemini-cli-mcp-openai-bridge",
-  "version": "0.1.13",
+  "version": "0.2.0",
+  "description": "Gemini CLI MCP and OpenAI-compatible API bridge server",
   "type": "module",
   "main": "dist/index.js",
   "bin": {
     "gemini-cli-bridge": "dist/index.js"
   },
   "repository": "Intelligent-Internet/gemini-cli-common-bridge",
+  "license": "Apache-2.0",
+  "keywords": [
+    "gemini",
+    "mcp",
+    "openai",
+    "ai",
+    "bridge",
+    "model-context-protocol"
+  ],
+  "author": "Intelligent Internet",
+  "bugs": {
+    "url": "https://github.com/Intelligent-Internet/gemini-cli-common-bridge/issues"
+  },
+  "homepage": "https://github.com/Intelligent-Internet/gemini-cli-common-bridge#readme",
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
   "scripts": {
-    "build": "node ../../scripts/build_package.js",
+    "build": "node esbuild.config.js",
     "clean": "rm -rf dist",
     "start": "node dist/index.js",
     "debug": "node --inspect-brk dist/index.js",
@@ -33,6 +53,7 @@
   "devDependencies": {
     "@types/express": "^5.0.3",
     "@types/node": "^24.1.0",
+    "esbuild": "^0.24.0",
     "typescript": "^5.3.3",
     "vitest": "^3.1.1"
   },
